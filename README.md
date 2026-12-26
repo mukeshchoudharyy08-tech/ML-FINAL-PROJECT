@@ -4,6 +4,8 @@ A supervised Machine Learning (Linear Regression) project and interactive **Stre
 
 > **How to read depth:** Depth is measured downward from ground level in metres. **Lower depth = water closer to the surface (safer)**; **higher depth = deeper water table (greater depletion risk)**.
 
+> **Full Report:** See [PROJECT_REPORT.md](PROJECT_REPORT.md) for the complete academic project report (abstract, dataset analysis, architecture, model equations, evaluation tables, testing, and future scope).
+
 ---
 
 ## Key Features
